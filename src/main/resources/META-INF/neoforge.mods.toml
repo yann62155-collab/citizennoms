@@ -1,0 +1,27 @@
+modLoader="javafml"
+loaderVersion="[4,)"
+license="All Rights Reserved"
+
+[[mods]]
+modId="citizennoms"
+version="${mod_version}"
+displayName="Citizen Noms"
+authors="Ishawakiii"
+description='''Les admins changent le nom affiché des joueurs (chat, liste Tab, nom au-dessus de la tête). Mod serveur uniquement : visible par les joueurs PC et console (Geyser).'''
+
+[[mixins]]
+config="citizennoms.mixins.json"
+
+[[dependencies.citizennoms]]
+modId="neoforge"
+type="required"
+versionRange="[21.1.215,)"
+ordering="NONE"
+side="SERVER"
+
+[[dependencies.citizennoms]]
+modId="minecraft"
+type="required"
+versionRange="[1.21.1]"
+ordering="NONE"
+side="SERVER"
