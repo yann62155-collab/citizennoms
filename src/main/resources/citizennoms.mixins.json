@@ -1,0 +1,12 @@
+{
+  "required": true,
+  "minVersion": "0.8",
+  "package": "fr.citizen.noms.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "mixins": [
+    "PlayerInfoEntryMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}
